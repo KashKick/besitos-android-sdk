@@ -64,7 +64,7 @@ Offerwall.show(
 )
 ```
 
-Open the offers-only route:
+Open the Combined route:
 
 ```kotlin
 Offerwall.show(
@@ -125,9 +125,9 @@ Offerwall.show(this, config)
 The SDK builds one of these URLs:
 
 - Default route: `https://wall.besitos.ai/v2/{partnerId}?...`
-- Offers-only route: `https://wall.besitos.ai/offers/{partnerId}?...`
+- Combined route: `https://wall.besitos.ai/offers/{partnerId}?...`
 
-`onlyOffers = true` switches to the offers-only route.
+`onlyOffers = true` switches to the Combined route.
 
 ## API
 
