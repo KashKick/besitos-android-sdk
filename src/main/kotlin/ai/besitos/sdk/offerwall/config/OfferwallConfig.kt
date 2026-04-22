@@ -14,7 +14,7 @@ package ai.besitos.sdk.offerwall.config
  * @property info Optional additional custom metadata in string format.
  * @property hideHeader Whether to hide the top navigation header in the offerwall.
  * @property hideFooter Whether to hide the bottom navigation footer in the offerwall.
- * @property onlyOffers Whether to open the offers-only route instead of the default route.
+ * @property onlyOffers Whether to open the Combined route instead of the default route.
  */
 data class OfferwallConfig(
     val partnerId: String,

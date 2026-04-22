@@ -26,7 +26,7 @@ object Offerwall {
      * @param userId Unique identifier for the current user.
      * @param placementId Unique identifier for the offerwall placement.
      * @param params Optional additional parameters for tracking and analytics.
-     * @param onlyOffers Whether to open the offers-only route instead of the default route.
+     * @param onlyOffers Whether to open the Combined route instead of the default route.
      */
     @JvmOverloads
     fun show(

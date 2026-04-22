@@ -10,7 +10,7 @@ Native Android SDK for launching the Besitos offerwall inside a managed `WebView
 - Kotlin-first API with Java interop
 - Managed `Activity` and `WebView` lifecycle
 - Safe URL construction with parameter encoding
-- Optional offer-only route via `onlyOffers`
+- Optional Combined route via `onlyOffers`
 - Built-in loading and error states
 - Optional debug logging
 
